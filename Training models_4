@@ -1,0 +1,12 @@
+In this chapter we will start by looking at the Linear Regression model, one of the
+simplest models there is. We will discuss two very different ways to train it:
+• Using a direct “closed-form” equation that directly computes the model parameters
+that best fit the model to the training set (i.e., the model parameters that
+minimize the cost function over the training set).
+• Using an iterative optimization approach called Gradient Descent (GD) that
+gradually tweaks the model parameters to minimize the cost function over the
+training set, eventually converging to the same set of parameters as the first
+method. We will look at a few variants of Gradient Descent that we will use again
+and again when we study neural networks in Part II: Batch GD, Mini-batch GD,
+and Stochastic GD.
+
